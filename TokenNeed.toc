@@ -1,0 +1,13 @@
+## Interface: 120005
+## Title: TokenNeed
+## Author: Safcapone-Zul'jin, Codex rewrite
+## Version: 1.4.11
+## Notes: Token-aware tracking for native Need rolls.
+## SavedVariables: TOKENNEED_DB
+
+core.lua
+tokens.lua
+comm.lua
+native_loot.lua
+dashboard.lua
+options.lua
